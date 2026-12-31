@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Zhang
+    given-names: Chuanyin
+    affiliation: "Chinese Academy of Surveying and Mapping"
+    website: "https://www.zcyphygeodesy.com/en/"
+title: "Oceantideloadharmsynth — Fortran codes for spherical harmonic synthesis of ocean tidal load effects on all-element geodetic variations"
+version: 1.0.0
+date-released: "2026-12-31"
+license: CC0-1.0
+url: "https://github.com/zcyphygeodesy/Oceantideloadharmsynth"
